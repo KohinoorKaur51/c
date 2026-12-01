@@ -1,0 +1,12 @@
+BOB TASK CHECKER RESULTS
+
+Canonical metadata: PASS
+Canonical entries: 27
+Excluded entries: 1
+Generated tests: 26
+Reference tests executed: 26
+Failures: 0
+Ignored tests: 0
+
+Command: python3 tools/course_checks/r48-t032.py
+Result: PASS
