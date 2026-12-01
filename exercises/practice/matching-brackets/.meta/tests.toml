@@ -11,12 +11,15 @@
 
 [81ec11da-38dd-442a-bcf9-3de7754609a5]
 description = "paired square brackets"
+comment = "Included as test_paired_square_brackets: is_paired(\"[]\") matches '[' via is_opening/is_matching and reaches '\\0' in match()."
 
 [287f0167-ac60-4b64-8452-a0aa8f4e5238]
 description = "empty string"
+comment = "Included as test_empty_string: is_paired(\"\") immediately sees *str == '\\0' in match() and returns *res == '\\0' (true)."
 
 [6c3615a3-df01-4130-a731-8ef5f5d78dac]
 description = "unpaired brackets"
+comment = "Included as test_unpaired_brackets: is_paired(\"[[\") fails is_matching('[', '\\0') in match() and returns non-'\\0', yielding false."
 
 [9d414171-9b98-4cac-a4e5-941039a97a77]
 description = "wrong ordered brackets"
