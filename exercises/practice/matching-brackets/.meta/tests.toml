@@ -12,11 +12,17 @@
 [81ec11da-38dd-442a-bcf9-3de7754609a5]
 description = "paired square brackets"
 
+comment = "Accepts [] because the opening and closing square brackets match."
+
 [287f0167-ac60-4b64-8452-a0aa8f4e5238]
 description = "empty string"
 
+comment = "Accepts an empty string because it contains no unmatched brackets."
+
 [6c3615a3-df01-4130-a731-8ef5f5d78dac]
 description = "unpaired brackets"
+
+comment = "Rejects [[ because the opening brackets have no matching closing brackets."
 
 [9d414171-9b98-4cac-a4e5-941039a97a77]
 description = "wrong ordered brackets"

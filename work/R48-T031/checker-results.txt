@@ -1,0 +1,42 @@
+Total canonical cases: 20
+Expected included: 20
+Expected excluded: 0
+make clean exit code: 0
+make test exit code: 0
+
+MAKE CLEAN OUTPUT:
+rm -rf *.o *.out *.out.dSYM
+
+
+
+TEST OUTPUT:
+Compiling tests.out
+./test_matching_brackets.c:158:test_paired_square_brackets:[42mPASS[00m
+./test_matching_brackets.c:159:test_empty_string:[42mPASS[00m
+./test_matching_brackets.c:160:test_unpaired_brackets:[42mPASS[00m
+./test_matching_brackets.c:161:test_wrong_ordered_brackets:[42mPASS[00m
+./test_matching_brackets.c:162:test_wrong_closing_bracket:[42mPASS[00m
+./test_matching_brackets.c:163:test_paired_with_whitespace:[42mPASS[00m
+./test_matching_brackets.c:164:test_partially_paired_brackets:[42mPASS[00m
+./test_matching_brackets.c:165:test_simple_nested_brackets:[42mPASS[00m
+./test_matching_brackets.c:166:test_several_paired_brackets:[42mPASS[00m
+./test_matching_brackets.c:167:test_paired_and_nested_brackets:[42mPASS[00m
+./test_matching_brackets.c:168:test_unopened_closing_brackets:[42mPASS[00m
+./test_matching_brackets.c:169:test_unpaired_and_nested_brackets:[42mPASS[00m
+./test_matching_brackets.c:170:test_paired_and_wrong_nested_brackets:[42mPASS[00m
+./test_matching_brackets.c:171:test_paired_and_wrong_nested_brackets_but_innermost_are_correct:[42mPASS[00m
+./test_matching_brackets.c:172:test_paired_and_incomplete_brackets:[42mPASS[00m
+./test_matching_brackets.c:173:test_too_many_closing_brackets:[42mPASS[00m
+./test_matching_brackets.c:174:test_early_unexpected_brackets:[42mPASS[00m
+./test_matching_brackets.c:175:test_early_mismatched_brackets:[42mPASS[00m
+./test_matching_brackets.c:176:test_math_expression:[42mPASS[00m
+./test_matching_brackets.c:177:test_complex_latex_expression:[42mPASS[00m
+
+-----------------------
+20 Tests 0 Failures 0 Ignored 
+[42mOK[00m
+
+
+
+ERRORS:
+None
