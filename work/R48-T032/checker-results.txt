@@ -1,0 +1,53 @@
+Canonical cases: 27
+Local TOML entries: 27
+Excluded entries: 1
+Expected generated tests: 26
+Executed cases: 26
+Missing UUIDs: []
+Extra UUIDs: []
+Two-copy generation exact match: True
+Two-copy generation normalized match: True
+Learner stub unsolved: yes
+make clean exit code: 0
+make test exit code: 0
+
+MAKE CLEAN OUTPUT:
+rm -rf *.o *.out *.out.dSYM
+
+
+TEST OUTPUT:
+Compiling tests.out
+./test_bob.c:186:test_asking_a_question:[42mPASS[00m
+./test_bob.c:187:test_shouting:[42mPASS[00m
+./test_bob.c:188:test_forceful_question:[42mPASS[00m
+./test_bob.c:189:test_silence:[42mPASS[00m
+./test_bob.c:190:test_stating_something:[42mPASS[00m
+./test_bob.c:191:test_asking_a_numeric_question:[42mPASS[00m
+./test_bob.c:192:test_asking_gibberish:[42mPASS[00m
+./test_bob.c:193:test_question_with_no_letters:[42mPASS[00m
+./test_bob.c:194:test_non_letters_with_question:[42mPASS[00m
+./test_bob.c:195:test_prattling_on:[42mPASS[00m
+./test_bob.c:196:test_ending_with_whitespace:[42mPASS[00m
+./test_bob.c:197:test_multiple_line_question:[42mPASS[00m
+./test_bob.c:198:test_shouting_gibberish:[42mPASS[00m
+./test_bob.c:199:test_shouting_a_statement_containing_a_question_mark:[42mPASS[00m
+./test_bob.c:200:test_shouting_numbers:[42mPASS[00m
+./test_bob.c:201:test_shouting_with_special_characters:[42mPASS[00m
+./test_bob.c:202:test_shouting_with_no_exclamation_mark:[42mPASS[00m
+./test_bob.c:203:test_prolonged_silence:[42mPASS[00m
+./test_bob.c:204:test_alternate_silence:[42mPASS[00m
+./test_bob.c:205:test_other_whitespace:[42mPASS[00m
+./test_bob.c:206:test_talking_forcefully:[42mPASS[00m
+./test_bob.c:207:test_using_acronyms_in_regular_speech:[42mPASS[00m
+./test_bob.c:208:test_no_letters:[42mPASS[00m
+./test_bob.c:209:test_statement_containing_question_mark:[42mPASS[00m
+./test_bob.c:210:test_starting_with_whitespace:[42mPASS[00m
+./test_bob.c:211:test_non_question_ending_with_whitespace:[42mPASS[00m
+
+-----------------------
+26 Tests 0 Failures 0 Ignored 
+[42mOK[00m
+
+
+ERRORS:
+None

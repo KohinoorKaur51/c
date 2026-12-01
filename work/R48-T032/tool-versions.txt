@@ -1,0 +1,4 @@
+Python (system): Python 3.9.6
+Python (venv): Python 3.12.16
+Make: GNU Make 3.81
+C compiler: Apple clang version 21.0.0 (clang-2100.1.1.101)
